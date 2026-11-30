@@ -1,4 +1,4 @@
-# 04 - Esercitazione di Grammatica 26.11.19
+# Esercitazione di Grammatica 26.11.19
 
 [⬅ Torna all'indice](../README.md)
 

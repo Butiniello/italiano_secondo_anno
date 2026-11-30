@@ -1,4 +1,4 @@
-# 05 - La congiunzione
+# La congiunzione
 
 [⬅ Torna all'indice](../README.md)
 

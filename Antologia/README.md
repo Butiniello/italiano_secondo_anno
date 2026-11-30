@@ -1,4 +1,4 @@
-# 03 - Antologia
+# Antologia
 
 [⬅ Torna all'indice](../README.md)
 

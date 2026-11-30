@@ -1,4 +1,4 @@
-# 06 - Dante Alighieri
+# Dante Alighieri
 
 [⬅ Torna all'indice](../README.md)
 

@@ -1,4 +1,4 @@
-# 02 - Preposizioni
+# Preposizioni
 
 [⬅ Torna all'indice](../README.md)
 
