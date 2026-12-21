@@ -2,6 +2,12 @@
 
 [⬅ Torna all'indice](../README.md)
 
+## Immagini
+
+### Pronome o aggettivo
+
+[![Pronome o aggettivo](Pronome%20o%20aggettivo.png)](Pronome%20o%20aggettivo.png)
+
 ## Pagine interattive
 
 - [Flashcard sfida verbi](https://butiniello.github.io/italiano_secondo_anno/Grammatica/Il%20verbo/Flashcard%20sfida%20verbi.html)
